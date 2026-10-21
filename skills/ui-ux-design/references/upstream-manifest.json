@@ -1,0 +1,73 @@
+{
+  "repository": "https://github.com/shadcn-ui/ui",
+  "commit": "3ba91b1cc83e1bbe4ab35a422ff2a694849c5048",
+  "retrieved": "2026-09-10",
+  "files": [
+    {
+      "upstream_path": "skills/shadcn/SKILL.md",
+      "bundled_path": "vendor/shadcn/upstream-skill.md",
+      "upstream_sha256": "deba6c5152d9835892fa7dffeb1fedbb689ddac7e59e14e57ec5eaf9463309e4",
+      "bundled_sha256": "deba6c5152d9835892fa7dffeb1fedbb689ddac7e59e14e57ec5eaf9463309e4"
+    },
+    {
+      "upstream_path": "skills/shadcn/cli.md",
+      "bundled_path": "vendor/shadcn/cli.md",
+      "upstream_sha256": "a381e35bf36fe7bb851952c13707e01e82434fd7a4a4e53f6df26c6370838904",
+      "bundled_sha256": "18b8e4070802bb72a8074481126763424949ea68b2ca655d25f6d4e7fbdf0747"
+    },
+    {
+      "upstream_path": "skills/shadcn/customization.md",
+      "bundled_path": "vendor/shadcn/customization.md",
+      "upstream_sha256": "84c1d47168c4b8adb5840e4af30a4e373ae3377c1110478c8974f398dd63f5ba",
+      "bundled_sha256": "ff299387cf661c829e42c6a7ccc46f42ea816f4b975bdb48d705409a84683a74"
+    },
+    {
+      "upstream_path": "skills/shadcn/mcp.md",
+      "bundled_path": "vendor/shadcn/mcp.md",
+      "upstream_sha256": "8d696b4e45b7d0e337367248513bd9acebe8f3bcfd7b748c775e5a337c8f38c8",
+      "bundled_sha256": "8d696b4e45b7d0e337367248513bd9acebe8f3bcfd7b748c775e5a337c8f38c8"
+    },
+    {
+      "upstream_path": "skills/shadcn/registry.md",
+      "bundled_path": "vendor/shadcn/registry.md",
+      "upstream_sha256": "4f239be36bd2b58e17047db1ca80ab7da00e15a8b73242e5e4d50d113c4caa05",
+      "bundled_sha256": "4f239be36bd2b58e17047db1ca80ab7da00e15a8b73242e5e4d50d113c4caa05"
+    },
+    {
+      "upstream_path": "skills/shadcn/rules/base-vs-radix.md",
+      "bundled_path": "vendor/shadcn/rules/base-vs-radix.md",
+      "upstream_sha256": "2b2deb47d004285220c1fc6b38bb2edc2d0ccbcdafd031b0b189d5d8ed0d1ba8",
+      "bundled_sha256": "2b2deb47d004285220c1fc6b38bb2edc2d0ccbcdafd031b0b189d5d8ed0d1ba8"
+    },
+    {
+      "upstream_path": "skills/shadcn/rules/chat.md",
+      "bundled_path": "vendor/shadcn/rules/chat.md",
+      "upstream_sha256": "de29c12524a27578a59ecf8c95ea939278c1a3572a3706bfc99f6f92cb770b7b",
+      "bundled_sha256": "de29c12524a27578a59ecf8c95ea939278c1a3572a3706bfc99f6f92cb770b7b"
+    },
+    {
+      "upstream_path": "skills/shadcn/rules/composition.md",
+      "bundled_path": "vendor/shadcn/rules/composition.md",
+      "upstream_sha256": "f282df828d83a91132a846ddb62eea149a7c7c94822e9ca88cfddf85af01aa41",
+      "bundled_sha256": "f282df828d83a91132a846ddb62eea149a7c7c94822e9ca88cfddf85af01aa41"
+    },
+    {
+      "upstream_path": "skills/shadcn/rules/forms.md",
+      "bundled_path": "vendor/shadcn/rules/forms.md",
+      "upstream_sha256": "29593e14381e34626f8e0e9c15c59f3394b92a0623af6a6ec94585400123853c",
+      "bundled_sha256": "29593e14381e34626f8e0e9c15c59f3394b92a0623af6a6ec94585400123853c"
+    },
+    {
+      "upstream_path": "skills/shadcn/rules/icons.md",
+      "bundled_path": "vendor/shadcn/rules/icons.md",
+      "upstream_sha256": "d4a58266648872d9ee07d0c2368843a1cb88b8253b7f528dd7bda9d68b6c2535",
+      "bundled_sha256": "d4a58266648872d9ee07d0c2368843a1cb88b8253b7f528dd7bda9d68b6c2535"
+    },
+    {
+      "upstream_path": "skills/shadcn/rules/styling.md",
+      "bundled_path": "vendor/shadcn/rules/styling.md",
+      "upstream_sha256": "f88fbd72dff862805b786dc7d7e4c74c83030fc278c5b97c993e4e665001798c",
+      "bundled_sha256": "f88fbd72dff862805b786dc7d7e4c74c83030fc278c5b97c993e4e665001798c"
+    }
+  ]
+}

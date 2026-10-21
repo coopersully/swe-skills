@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Panel"
+  short_description: "Independent full PR reviews with evidence-based rulings"
+  default_prompt: "Use $review-panel to run the configured reviewers on this PR and assess every finding without applying changes."

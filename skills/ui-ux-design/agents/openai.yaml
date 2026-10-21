@@ -1,0 +1,6 @@
+interface:
+  display_name: "UI/UX Design"
+  short_description: "Shared shadcn screens, accessible UI, and concise copy"
+  default_prompt: "Use $ui-ux-design to refine this screen with shared shadcn blocks, consistent theme tokens, accessible interactions, and concise UX copy."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,18 @@
+{
+  "defaultPreset": "cli-defaults",
+  "reviewSkill": "review-pr",
+  "timeoutMinutes": 45,
+  "coderabbitStartGraceMinutes": 2,
+  "presets": {
+    "cli-defaults": [
+      {
+        "label": "claude",
+        "harness": "claude"
+      },
+      {
+        "label": "codex",
+        "harness": "codex"
+      }
+    ]
+  }
+}
