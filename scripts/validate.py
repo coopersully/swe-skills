@@ -50,7 +50,13 @@ def validate():
         if not path.is_file() or path.suffix not in {".md", ".py", ".yaml"}:
             continue
         text = path.read_text()
-        if re.search(r"occupi|\bCooper\b|\bOCC-\d|/Users/|C0AN1UVNBGW|U0A9UT3KR7A", text, re.I):
+        # This explicitly personal skill names its operator; private paths and
+        # unrelated source-project identifiers remain prohibited everywhere.
+        personal_host_skill = path.relative_to(ROOT / "skills").parts[0] == "mac-mini-hosting"
+        identity_pattern = r"occupi|\bOCC-\d|/Users/|C0AN1UVNBGW|U0A9UT3KR7A"
+        if not personal_host_skill:
+            identity_pattern += r"|\bCooper\b"
+        if re.search(identity_pattern, text, re.I):
             errors.append(f"{path.relative_to(ROOT)}: source-project identity remains")
         if re.search(r"\[TODO:|\bFIXME\b", text):
             errors.append(f"{path.relative_to(ROOT)}: unfinished scaffold")

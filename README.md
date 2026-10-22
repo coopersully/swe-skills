@@ -13,6 +13,9 @@ Portable engineering workflows for GitHub, Linear, repository knowledge, and wor
 | Work discovery | [my-tasks](skills/my-tasks/SKILL.md), [sprint](skills/sprint/SKILL.md), [bugs](skills/bugs/SKILL.md), [support](skills/support/SKILL.md), [worklist](skills/worklist/SKILL.md) |
 | UI and UX | [ui-ux-design](skills/ui-ux-design/SKILL.md) |
 | Coordination | [oversight](skills/oversight/SKILL.md) |
+| Personal hosting | [mac-mini-hosting](skills/mac-mini-hosting/SKILL.md) |
+
+`mac-mini-hosting` is intentionally specific to Cooper's shared Mac Mini, while its deployment, CI, contributor controls, migration, and recovery patterns apply across the projects hosted there. Its public host profile describes local discovery; private machine inventory remains local. Preserve an existing private host profile when installing updates.
 
 ## Deep review
 

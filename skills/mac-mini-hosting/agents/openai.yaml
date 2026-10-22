@@ -1,0 +1,6 @@
+interface:
+  display_name: "Mac Mini Hosting"
+  short_description: "Host Cooper's apps, game servers, and bots safely"
+  default_prompt: "Use $mac-mini-hosting to deploy or operate this project on Cooper's shared Mac Mini."
+policy:
+  allow_implicit_invocation: true
