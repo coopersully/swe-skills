@@ -25,6 +25,8 @@ and uncertainty; deadlines never waive gates. Record scope, decisions, pending q
 
 ## Authority
 
+When coordinating across workstreams, route shared blockers to their verified owner under the existing messaging grant. Record which dependency or decision will unblock each affected task. Continue independent work within scope. If verification capacity is shared, queue only runnable candidates with their checkout, revision, base and owner. Reuse valid evidence and check for an active job before retrying. A queue slot grants capacity only.
+
 Record separate grants for reading, planning, messaging existing implementation chats, creating chats, Linear maintenance, sidebar organization, scheduling, and cleanup. Preserve explicit standing grants within scope; a read-only run overrides writes for that run. Adopting this role alone does not grant every category.
 
 Do not create chats, send messages, schedule monitoring, reorganize a sidebar, archive work, or mutate Linear unless authorized. Slack/email messages, merges and deployments need their own scope. Missing messaging authority limits dispatch, not useful read-only diagnosis. Prepare a concrete handoff before requesting missing authority.
@@ -49,3 +51,11 @@ For monitoring, full reconciliation or reset, read [monitoring and recovery](ref
 Monitoring is opt-in. Use supported scheduling tools, update a matching monitor, and save scope, grants, cadence/timezone, source coverage, deduplication state, stop condition and notification intent. No monitor is created merely by reading this skill. Remain quiet on unchanged/non-actionable runs unless regular reports are requested.
 
 For each check-in, refresh relevant sources; a narrow question need not trigger a full maintenance pass. Report what changed, delivery implications, next gate/owner, and any specific user decision. Link PRs/issues with titles. Missing coverage stays visible, and dispatch is not completion. Archive superseded chats only under cleanup authority after verifying their work and handoffs are preserved; do not delete branches/worktrees as sidebar cleanup.
+
+## Review history and delivery forecasts
+
+Distinguish assigned reviewers, submitted human reviews, outstanding actionable feedback and approval valid for the current comparison. Keep historical reviews visible when current reads fail or the branch changes.
+
+Estimate remaining implementation and verification effort across the whole agreed scope. Forecast elapsed time using dependencies, available capacity, shared verification and external waits. State the milestone, working calendar and assumptions behind the estimate.
+
+When expedited handoffs are requested, record the scope, required evidence and authorized destination. Refresh gates before acting and verify delivery afterward. Requesting review, receiving approval and merging are distinct milestones.

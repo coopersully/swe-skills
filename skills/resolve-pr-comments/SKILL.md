@@ -13,7 +13,7 @@ Read repository instructions and resolve live repository, PR URL, head/base, and
 
 A request to fix feedback authorizes in-scope fixes and relevant verification. Honor publication scope already granted. Posting replies, resolving threads, and sending Slack messages require the corresponding user authorization. Complete independent repairs and prepare concrete replies before asking for any missing posting authority. A read-only or dry-run request performs no edits or external writes.
 
-Optional flags: `--dry-run` makes all work read-only; `--post=github`, `--post=slack`, or `--post=all` authorizes useful replies only to those destinations; `--post=none` suppresses replies. `--auto`/`--autonomous` authorizes verified fixes, feature-branch publication, eligible resolutions, and GitHub replies. It does not implicitly enable Slack, approval, merging, or history rewriting. Explicit posting restrictions override auto. Reject unknown flags before writing.
+Optional flags: `--dry-run` makes all work read-only; `--post=github`, `--post=slack`, or `--post=all` authorizes useful replies only to those destinations; `--post=none` suppresses replies. `--auto`/`--autonomous` includes verified fixes, feature-branch publication, eligible resolutions, GitHub replies, and human-reviewer handoffs in destinations enabled for this workflow. Discover any team-messaging destination from project configuration or explicit instructions. A current explicit destination override narrows posting; dry-run wins. A newer direct user authorization supersedes older task-setup posting restrictions for this invocation. Auto never authorizes approval, merging, or history rewriting. Reject unknown flags before writing.
 
 ## Collect all feedback
 
@@ -51,4 +51,8 @@ Do not resolve disagreement by silently accepting every suggestion. Explain supp
 
 ## Report
 
-Return PR title/link, fixes and publication state, verification, answered/unanswered questions, resolved/unresolved threads, and concrete drafts or blockers. Slack updates, when explicitly authorized, use a verified thread and real reviewer IDs; avoid duplicate explanations and bot-only notifications.
+Return PR title/link, fixes and publication state, verification, answered/unanswered questions, resolved/unresolved threads, and concrete drafts or blockers. When Slack delivery is enabled, handled human feedback includes a concise Slack handoff in the verified PR thread with real reviewer IDs. Read the thread first to avoid duplicates, post, then read back and report the message permalink. Failure of a requested delivery is a partial/blocked result, not completed. Avoid bot-only notifications.
+
+## Deferred review work
+
+When a developer explicitly defers a concrete change, capture the original thread, remaining behavior and acceptance criteria. Search the tracker for existing ownership before creating a follow-up under the granted scope. Link the matching issue in any authorized reply and mark the disposition as deferred. Resolve the thread only when the agreed handoff is evidenced and resolution is authorized. A suggestion alone does not establish a commitment.

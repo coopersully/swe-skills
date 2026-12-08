@@ -1,6 +1,6 @@
 ---
 name: brief
-description: "Use when briefing or summarizing a PR, explaining a branch, analyzing a changelist in detail, or saving a factual PR summary: purpose, behavior, risks, feedback and review focus."
+description: "Use when briefing or summarizing a PR, explaining a branch, analyzing a changelist in detail, checking merge readiness, or saving a factual PR summary: purpose, behavior, risks, feedback and review focus."
 ---
 
 # Brief
@@ -21,3 +21,7 @@ Return a briefing scannable in about a minute:
 - One to three suggested review focus areas.
 
 State missing context and uncertainty. Do not edit code, publish a review, declare approval, or schedule follow-up.
+
+## Merge readiness
+
+For a readiness question, inspect the live base, head, draft state, mergeability, required checks and applicable review requirements. Separate a queue label or historical approval from requirements satisfied on the current comparison. Report the blocking condition, next actor and any unavailable evidence. Use this read-only path without starting a fresh code review.

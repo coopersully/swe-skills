@@ -12,6 +12,8 @@ Portable engineering workflows for GitHub, Linear, repository knowledge, and wor
 | Linear maintenance | [linear-context](skills/linear-context/SKILL.md), [linear-work-sync](skills/linear-work-sync/SKILL.md), [linear-janitor](skills/linear-janitor/SKILL.md) |
 | Work discovery | [my-tasks](skills/my-tasks/SKILL.md), [sprint](skills/sprint/SKILL.md), [bugs](skills/bugs/SKILL.md), [support](skills/support/SKILL.md), [worklist](skills/worklist/SKILL.md) |
 | UI and UX | [ui-ux-design](skills/ui-ux-design/SKILL.md) |
+| Branch management | [claim-branch](skills/claim-branch/SKILL.md), [split-to-prs](skills/split-to-prs/SKILL.md) |
+| Review queue and visual verification | [review-open-prs](skills/review-open-prs/SKILL.md), [preview](skills/preview/SKILL.md) |
 | Coordination | [oversight](skills/oversight/SKILL.md) |
 | Personal hosting | [mac-mini-hosting](skills/mac-mini-hosting/SKILL.md) |
 

@@ -33,3 +33,7 @@ Record each relevant concern as covered, finding, not applicable, or incomplete,
 Re-read live head/base before an authorized publication; changed revisions require examining the affected delta. Bind inline comments to verified lines in that comparison. Never approve your own PR. A comment-only posting request does not imply approval or changes-requested authority. Slack notification and reviewer assignment require separate scope.
 
 Use independent reviewers only when requested or required by the repository's workflow and supported by the host. Serial self-review may be useful but is not independent coverage. Return severity-ordered findings, coverage/gaps, comparison, checks used, and posted review receipt when applicable. No findings means none found within the stated coverage, not proof of perfection.
+
+## Deferred review work
+
+When a developer explicitly defers a concrete change, capture the original thread, remaining behavior and acceptance criteria. Search the tracker for existing ownership before creating a follow-up under the granted scope. Link the matching issue in any authorized reply and mark the disposition as deferred. Resolve the thread only when the agreed handoff is evidenced and resolution is authorized. A suggestion alone does not establish a commitment.
